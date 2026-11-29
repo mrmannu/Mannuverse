@@ -1,0 +1,1 @@
+export default function SectionHeading({ label, title, right }) { return <div className="section-heading"><div><span className="eyebrow">{label}</span><h2>{title}</h2></div>{right && <div className="section-heading-right">{right}</div>}</div> }
